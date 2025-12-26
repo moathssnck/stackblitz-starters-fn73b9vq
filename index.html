@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>خدمة الفحص الفني الدوري</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      body {
+        font-family: 'Tahoma', Arial, sans-serif;
+        margin: 0;
+        background-color: #f5f7fa;
+        color: #333;
+      }
+
+      header {
+        background-color: #004aad;
+        color: #fff;
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      header h1 {
+        margin-bottom: 10px;
+      }
+
+      main {
+        padding: 30px 20px;
+        max-width: 900px;
+        margin: auto;
+        text-align: center;
+      }
+
+      .buttons {
+        margin-top: 30px;
+      }
+
+      .btn {
+        display: inline-block;
+        margin: 10px;
+        padding: 14px 28px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-size: 16px;
+      }
+
+      .btn-primary {
+        background-color: #004aad;
+        color: #fff;
+      }
+
+      .btn-secondary {
+        background-color: #e0e0e0;
+        color: #333;
+      }
+
+      footer {
+        background-color: #222;
+        color: #ccc;
+        padding: 20px;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      footer a {
+        color: #9ecbff;
+        text-decoration: none;
+        margin: 0 8px;
+      }
+
+      /* Cookie banner */
+      .cookie-banner {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        background-color: #333;
+        color: #fff;
+        padding: 15px;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      .cookie-banner button {
+        margin-right: 10px;
+        padding: 8px 16px;
+        border: none;
+        background-color: #004aad;
+        color: #fff;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>خدمة الفحص الفني الدوري</h1>
+      <p>
+        احجز موعد فحص مركبتك بسهولة وسرعة. خدمة احترافية وموثوقة لضمان سلامتك
+        على الطريق
+      </p>
+    </header>
+
+    <main>
+      <div class="buttons">
+        <a href="#" class="btn btn-primary">احجز موعد الآن</a>
+        <a href="#more-info" class="btn btn-secondary">معلومات أكثر</a>
+      </div>
+
+      <section id="more-info" style="margin-top: 40px">
+        <h2>لماذا الفحص الفني الدوري؟</h2>
+        <p>
+          يهدف الفحص الفني الدوري إلى التأكد من سلامة المركبة وصلاحيتها للسير،
+          وتقليل الحوادث المرورية، والحفاظ على سلامة السائقين والركاب.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <a href="#privacy">سياسة الخصوصية</a> |
+        <a href="#security">سياسة الأمان</a> |
+        <a href="#cookies">سياسة ملفات تعريف الارتباط</a>
+      </p>
+      <p>© 2025 جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- Privacy, Security, Cookies Sections (can be separate pages) -->
+    <section id="privacy" hidden>
+      <h2>سياسة الخصوصية</h2>
+      <p>
+        نحن نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. يتم استخدام المعلومات
+        فقط لأغراض حجز المواعيد وتحسين جودة الخدمة.
+      </p>
+    </section>
+
+    <section id="security" hidden>
+      <h2>سياسة الأمان</h2>
+      <p>
+        نستخدم إجراءات تقنية وتنظيمية مناسبة لحماية بيانات المستخدمين من الوصول
+        غير المصرح به أو الاستخدام غير القانوني.
+      </p>
+    </section>
+
+    <section id="cookies" hidden>
+      <h2>سياسة ملفات تعريف الارتباط</h2>
+      <p>
+        نستخدم ملفات تعريف الارتباط لتحسين تجربة المستخدم وتحليل الأداء. يمكنك
+        التحكم في إعدادات الكوكيز من خلال متصفحك.
+      </p>
+    </section>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+      هذا الموقع يستخدم ملفات تعريف الارتباط لتحسين تجربتك.
+      <button onclick="acceptCookies()">موافق</button>
+    </div>
+
+    <script>
+      function acceptCookies() {
+        document.getElementById('cookieBanner').style.display = 'none';
+        // هنا يمكنك حفظ الموافقة في localStorage أو cookies
+        localStorage.setItem('cookiesAccepted', 'true');
+      }
+
+      if (localStorage.getItem('cookiesAccepted') === 'true') {
+        document.getElementById('cookieBanner').style.display = 'none';
+      }
+    </script>
+  </body>
+</html>
